@@ -39,7 +39,6 @@ O livro foi atualizado com sucesso.
 A API retornou o status esperado.
 Os dados alterados foram apresentados corretamente.
 
-A resposta foi retornada em JSON.
 Status: 🟢 PASSOU
 
 
