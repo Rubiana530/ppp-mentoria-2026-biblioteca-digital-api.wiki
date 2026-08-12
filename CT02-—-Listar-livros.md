@@ -1,3 +1,5 @@
+Objetivo: Confirmar se a API mostra a listagem dos livros
+
 Pré-condição: API em execução.
 
 No Swagger:
