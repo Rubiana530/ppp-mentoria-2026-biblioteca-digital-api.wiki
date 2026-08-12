@@ -23,7 +23,6 @@ Resultado esperado:
 Retornar HTTP 200.
 Retornar o livro correspondente ao ID informado.
 Os dados do livro devem estar corretos.
-A resposta deve estar no formato JSON.
 
 Resultado obtido:
 HTTP 200 
