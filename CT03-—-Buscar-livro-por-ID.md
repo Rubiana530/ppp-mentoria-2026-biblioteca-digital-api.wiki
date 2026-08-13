@@ -5,11 +5,12 @@ Endpoint:
 GET /livros/{id}
 
 Pré-condição:
-Existir um livro cadastrado na API com o ID informado.
+API em execução e existência de um livro cadastrado com o ID informado.
 
 Dados de entrada:
-Campo ID
-Valor 1
+
+Campo | Valor
+ID    | 1
 
 Passos:
 Acessar o Swagger da API.
@@ -18,18 +19,16 @@ Clicar em Try it out.
 Informar o ID 1.
 Clicar em Execute.
 Validar o código HTTP e o corpo da resposta.
+Validar se os dados retornados correspondem ao livro consultado.
 
 Resultado esperado:
-Retornar HTTP 200.
-Retornar o livro correspondente ao ID informado.
-Os dados do livro devem estar corretos.
+A API deve retornar HTTP 200 e apresentar os dados do livro correspondente ao ID informado em formato JSON.
 
 Resultado obtido:
-HTTP 200 
-Livro O Senhor dos Anéis retornado corretamente 
-ID 1 retornado corretamente 
+A API retornou HTTP 200 e apresentou corretamente os dados do livro O Senhor dos Anéis, correspondente ao ID 1.
+
+Status:
+🟢 PASSOU
+
 <img width="1426" height="897" alt="Captura de tela 2026-08-12 172229" src="https://github.com/user-attachments/assets/1757a3ad-d1dd-4e0b-be65-6b189ead0976" />
 
-Dados do livro apresentados em JSON 
-
-Status: 🟢 PASSOU
