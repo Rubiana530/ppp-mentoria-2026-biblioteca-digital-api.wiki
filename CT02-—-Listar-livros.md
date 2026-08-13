@@ -29,7 +29,7 @@ categoria
 disponivel
 
 Resultado obtido:
-A API retornou HTTP 200 e apresentou a lista dos livros cadastrados com os campos esperados.
+A API retornou HTTP 200 e apresentou a lista dos livros retornando com sucesso.
 
 Status:
 🟢 PASSOU
