@@ -20,13 +20,13 @@ Validar o código HTTP e o corpo da resposta.
 Resultado esperado:
 A API deve retornar HTTP 200 e uma lista contendo os livros cadastrados.
 Cada livro deve apresentar os campos:
-id
-titulo
-autor
-isbn
-anoPublicacao
-categoria
-disponivel
+id-
+titulo-
+autor-
+isbn-
+anoPublicacao-
+categoria-
+disponivel-
 
 Resultado obtido:
 A API retornou HTTP 200 e apresentou a lista dos livros retornando com sucesso.
