@@ -1,0 +1,1 @@
+Execução de testes realizados em Testes ADHOC que é baseado na exploração do software.
