@@ -25,7 +25,7 @@ Resultado esperado:
 A API deve retornar HTTP 200 e confirmar a exclusão do livro. Ao consultar novamente a lista de livros, o livro excluído não deve ser apresentado.
 
 Resultado obtido:
-A API retornou HTTP 200 e apresentou e mensagem de livro excluído
+A API retornou HTTP 200 e apresentou e mensagem de livro excluído.
 
 Status: 🟢 PASSOU
 
