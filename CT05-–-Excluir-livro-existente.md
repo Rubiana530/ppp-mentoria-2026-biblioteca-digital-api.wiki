@@ -28,6 +28,8 @@ Resultado obtido:
 Status Code 200 e mensagem de livro excluído
 
 Status: 🟢 PASSOU
+
+
 <img width="743" height="463" alt="Captura de tela 2026-08-13 200138" src="https://github.com/user-attachments/assets/d56d7ba4-4c12-43bc-95ba-c48d99f66717" />
 
 
