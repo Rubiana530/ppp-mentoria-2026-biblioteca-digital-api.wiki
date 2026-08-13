@@ -26,8 +26,9 @@ Resultado esperado:
 A API deve cadastrar o leitor e retornar HTTP 201, gerando um ID para o leitor.
 
 Resultado obtido:
-Leitor cadastrado com sucesso
+A API retornou HTTP 201 e apresentou a mensagem Leitor cadastrado com sucesso.
 
 Status: 🟢 PASSOU
+<img width="1417" height="795" alt="Captura de tela 2026-08-13 201550" src="https://github.com/user-attachments/assets/b18aaf10-6a75-41a8-bdbc-9a10456fe77b" />
 
 
