@@ -27,8 +27,7 @@ A API deve retornar HTTP 200 e apresentar os dados do livro correspondente ao ID
 Resultado obtido:
 A API retornou HTTP 200 e apresentou corretamente os dados do livro O Senhor dos Anéis, correspondente ao ID 1.
 
-Status:
-🟢 PASSOU
+Status do teste: PASSOU
 
 <img width="1426" height="897" alt="Captura de tela 2026-08-12 172229" src="https://github.com/user-attachments/assets/1757a3ad-d1dd-4e0b-be65-6b189ead0976" />
 
