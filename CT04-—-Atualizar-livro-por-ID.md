@@ -12,24 +12,25 @@ ID: 1
 
 Body:
 {
-  "titulo": "O Senhor dos Anéis - Edição Especial",
-  "autor": "J.R.R Tolkien",
-  "isbn": "9788553613379",
-  "anoPublicacao": 1954,
-  "categoria": "Fantasia"
+  "titulo": "A Revolução dos Bichos - edição especial",
+  "autor": "George Orwell",
+  "isbn": "9788535909555",
+  "anoPublicacao": 1945,
+  "categoria": "Ficção"
 }
+
 Passos:
 Acessar o Swagger da API.
 Localizar o endpoint PUT /livros/{id}.
 Clicar em Try it out.
 Informar o ID 1.
 Inserir os novos dados no Body.
-Alterar o título para O Senhor dos Anéis - Edição Especial.
+Alterar o título para "A Revolução dos Bichos- Edição Especial".
 Clicar em Execute.
 Validar o código HTTP e os dados retornados.
 
 Resultado esperado:
-A API deve retornar HTTP 200, atualizar os dados do livro e manter o livro associado ao ID 1.
+A API deve retornar HTTP 200, atualizar os dados do livro e manter o livro associado ao ID 4.
 
 Resultado obtido:
 A API retornou HTTP 200 e o livro foi atualizado com sucesso. O título alterado e os demais dados foram apresentados corretamente na resposta.
@@ -37,5 +38,6 @@ A API retornou HTTP 200 e o livro foi atualizado com sucesso. O título alterado
 Status:
 🟢 PASSOU
 
-<img width="741" height="702" alt="Captura de tela 2026-08-12 173731" src="https://github.com/user-attachments/assets/f75ad826-1f1b-499f-b484-88ad534dbdc8" />
+<img width="1417" height="842" alt="Captura de tela 2026-08-13 235011" src="https://github.com/user-attachments/assets/c9477777-28bc-4754-b88e-3a67dd708d5a" />
+
 
