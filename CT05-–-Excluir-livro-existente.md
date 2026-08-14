@@ -27,7 +27,7 @@ A API deve retornar HTTP 200 e confirmar a exclusão do livro. Ao consultar nova
 Resultado obtido:
 A API retornou HTTP 200 e apresentou uma mensagem de livro removido com sucesso.
 
-Status: 🟢 PASSOU
+Status do teste: PASSOU
 
 
 <img width="1418" height="883" alt="Captura de tela 2026-08-13 234038" src="https://github.com/user-attachments/assets/ddddf778-d05a-4620-a53d-c2fb64552150" />
