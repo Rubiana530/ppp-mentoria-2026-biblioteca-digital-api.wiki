@@ -23,7 +23,7 @@ Executar GET /leitores para confirmar a exclusão.
 Resultado esperado:
 A API deve retornar HTTP 200 e confirmar a exclusão do leitor. Ao consultar novamente a lista, o leitor excluído não deve ser apresentado.
 
-Resultado obtido: A API retorna HTTP Error: Not Found,
+Resultado obtido: A API retorna HTTP Error: Not Found
 
 Status do teste: BUG
 
