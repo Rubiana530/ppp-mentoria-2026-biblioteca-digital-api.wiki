@@ -32,7 +32,7 @@ Resultado esperado:
 A API deve retornar HTTP 200 e atualizar os dados do leitor informado. Os dados alterados devem permanecer associados ao mesmo ID.
 
 Resultado obtido:
-A API retornou um HTTP 404 Leitor não encontrado.
+A API retornou um HTTP 404 – Error: Not Found
 
 Status do teste: Bug
 
