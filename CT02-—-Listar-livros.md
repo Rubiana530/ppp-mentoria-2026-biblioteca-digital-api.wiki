@@ -31,8 +31,7 @@ disponivel
 Resultado obtido:
 A API retornou HTTP 200 e apresentou a lista dos livros retornada com sucesso.
 
-Status:
-🟢 PASSOU
+Status do teste: PASSOU
 <img width="1417" height="822" alt="Captura de tela 2026-08-13 233159" src="https://github.com/user-attachments/assets/3c0be600-19dd-4baf-a716-1ff4fa713159" />
 
 
