@@ -50,6 +50,12 @@ RF09 - Registrar devolução
 
 RF10 - Listar empréstimos
 
+RF11 — Buscar leitor por ID
+
+RF12 — Atualizar leitor 
+
+RF13 — Excluir leitor 
+
 ---
 
 ## Requisitos Não Funcionais
