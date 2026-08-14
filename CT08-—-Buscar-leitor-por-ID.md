@@ -25,5 +25,5 @@ A API deve retornar HTTP 200 e apresentar os dados do leitor correspondente ao I
 Resultado obtido:
 API retornou HTTP 200 com a mensagem Leitor encontrado.
 
-Status do teste: Passou
+Status do teste: PASSOU
 <img width="1420" height="912" alt="Captura de tela 2026-08-14 001239" src="https://github.com/user-attachments/assets/a57ae505-40c1-487c-9184-99c947c8b616" />
