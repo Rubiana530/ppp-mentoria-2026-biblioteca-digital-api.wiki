@@ -5,7 +5,7 @@ Endpoint:
 PUT /livros/{id}
 
 Pré-condição:
-API em execução e existência de um livro cadastrado com o ID 1.
+API em execução e existência de um livro cadastrado com o ID 4.
 
 Dados de entrada:
 ID: 1
