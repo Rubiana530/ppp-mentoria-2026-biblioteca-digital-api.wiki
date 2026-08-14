@@ -8,7 +8,7 @@ Pré-condição:
 API em execução e existência de um livro cadastrado com o ID informado.
 
 Campo | Valor 
-ID    | 5
+ID    | 3
 
 Confirme no GET /livros qual ID você deseja excluir antes de executar.
 
@@ -25,11 +25,12 @@ Resultado esperado:
 A API deve retornar HTTP 200 e confirmar a exclusão do livro. Ao consultar novamente a lista de livros, o livro excluído não deve ser apresentado.
 
 Resultado obtido:
-A API retornou HTTP 200 e apresentou e mensagem de livro excluído.
+A API retornou HTTP 200 e apresentou uma mensagem de livro removido com sucesso.
 
 Status: 🟢 PASSOU
 
 
-<img width="743" height="463" alt="Captura de tela 2026-08-13 200138" src="https://github.com/user-attachments/assets/d56d7ba4-4c12-43bc-95ba-c48d99f66717" />
+<img width="1418" height="883" alt="Captura de tela 2026-08-13 234038" src="https://github.com/user-attachments/assets/ddddf778-d05a-4620-a53d-c2fb64552150" />
+
 
 
