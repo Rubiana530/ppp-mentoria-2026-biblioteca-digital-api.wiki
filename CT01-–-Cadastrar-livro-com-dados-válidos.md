@@ -33,6 +33,6 @@ A API deve cadastrar o livro e retornar HTTP 201, gerar um ID para o livro e def
 Resultado obtido:
 A API retornou HTTP 201 e o livro foi cadastrado com sucesso, com geração de ID e disponibilidade definida como true.
 
-Status do teste:PASSOU
+Status do teste:Passou
 
 <img width="1420" height="807" alt="Captura de tela 2026-08-13 234430" src="https://github.com/user-attachments/assets/2ce1d9cc-fcec-408b-8512-4f3bbd3629de" />
