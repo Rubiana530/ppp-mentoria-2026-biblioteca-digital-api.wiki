@@ -8,12 +8,15 @@ Pré-condição:
 API em execução.
 
 Dados de entrada:
+
 {
-  "titulo": "O Senhor dos Anéis",
-  "autor": "J.R.R Tolkien",
-  "isbn": "9788533613379",
-  "anoPublicacao": 1954,
-  "categoria": "Fantasia"
+  "id": 4,
+  "titulo": "A Revolução dos Bichos",
+  "autor": "George Orwell",
+  "isbn": "9788535909555",
+  "anoPublicacao": 1945,
+  "categoria": "Ficção",
+  "disponível": true
 }
 
 Passos:
@@ -33,4 +36,4 @@ A API retornou HTTP 201 e o livro foi cadastrado com sucesso, com geração de I
 Status:
 🟢 PASSOU
 
-<img width="803" height="363" alt="Captura de tela 2026-08-12 160632" src="https://github.com/user-attachments/assets/b944eac0-83a5-4651-9244-076b528c4012" />
+<img width="1420" height="807" alt="Captura de tela 2026-08-13 234430" src="https://github.com/user-attachments/assets/2ce1d9cc-fcec-408b-8512-4f3bbd3629de" />
