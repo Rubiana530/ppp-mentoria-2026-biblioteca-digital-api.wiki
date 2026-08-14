@@ -56,6 +56,7 @@ RF12 — Atualizar leitor
 
 RF13 — Excluir leitor 
 
+
 ---
 
 ## Requisitos Não Funcionais
