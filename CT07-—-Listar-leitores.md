@@ -35,7 +35,7 @@ email
 telefone
 cpf
 
-Status:🟢 PASSOU
+Status do teste: PASSOU
 
 <img width="1421" height="805" alt="Captura de tela 2026-08-14 000104" src="https://github.com/user-attachments/assets/6c9f150b-b131-4341-959a-287178de2c8b" />
 .
