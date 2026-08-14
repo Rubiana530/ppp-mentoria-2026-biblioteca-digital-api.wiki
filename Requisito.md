@@ -64,5 +64,5 @@ RNF04 - A API deverá possuir tratamento de erros.
 
 RNF05 - Os testes automatizados serão desenvolvidos utilizando Playwright.
 
-RNF06 - Os testes manuais serão realizados utilizando Postman.
+RNF06 - Os testes manuais serão realizados utilizando Postman e o Swagger.
 
